@@ -36,7 +36,7 @@ module "aks" {
 
 // Provision the AKS cluster.
 module "cilium" {
-  source = "git::https://github.com/isovalent/terraform-k8s-cilium.git?ref=v1.6.3"
+  source = "git::https://github.com/isovalent/terraform-k8s-cilium.git?ref=1535e77191b840cea48716ad016b4dff05c8a1f0"
 
   cilium_helm_release_name              = "cilium"
   cilium_helm_chart                     = "cilium/cilium"
